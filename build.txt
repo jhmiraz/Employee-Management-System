@@ -1,0 +1,13 @@
+python manage.py migrate
+
+python manage.py runserver
+
+
+
+git::
+
+git init
+git remote add origin git@github.com:jhmiraz/ems.git
+git add .
+git commit -m "Initial commit of employee management system"
+git branch -M main
